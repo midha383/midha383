@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{ 
+    width: 547px;
+    height: 20px;
+    margin:0 auto;
+    
+}
+ul{
+    margin-top: 76px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    list-style-type: none;
+    width: 547px;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+.header_img{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 40px;
+}
+.main_card{
+    display: flex;
+    align-items: center;
+    margin-bottom: 60px;
+    gap: 10px;
+}
